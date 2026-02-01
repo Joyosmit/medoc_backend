@@ -1,0 +1,56 @@
+{
+  "doctor1": {
+    "doctorId": "697f0684778365defeb95be6",
+    "name": "Dr. Alice",
+    "slots": [
+      {
+        "slotId": "697f0684778365defeb95bea",
+        "label": "09:00-10:00"
+      },
+      {
+        "slotId": "697f0684778365defeb95beb",
+        "label": "10:00-11:00"
+      },
+      {
+        "slotId": "697f0684778365defeb95bec",
+        "label": "11:00-12:00"
+      }
+    ]
+  },
+  "doctor2": {
+    "doctorId": "697f0684778365defeb95be7",
+    "name": "Dr. Bob",
+    "slots": [
+      {
+        "slotId": "697f0684778365defeb95bed",
+        "label": "09:00-10:00"
+      },
+      {
+        "slotId": "697f0684778365defeb95bee",
+        "label": "10:00-11:00"
+      },
+      {
+        "slotId": "697f0684778365defeb95bef",
+        "label": "11:00-12:00"
+      }
+    ]
+  },
+  "doctor3": {
+    "doctorId": "697f0684778365defeb95be8",
+    "name": "Dr. Carol",
+    "slots": [
+      {
+        "slotId": "697f0684778365defeb95bf0",
+        "label": "09:00-10:00"
+      },
+      {
+        "slotId": "697f0684778365defeb95bf1",
+        "label": "10:00-11:00"
+      },
+      {
+        "slotId": "697f0684778365defeb95bf2",
+        "label": "11:00-12:00"
+      }
+    ]
+  }
+}
